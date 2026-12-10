@@ -1,8 +1,4 @@
-- Hi, I’m Ilya Kaverin
-- I’m interested in frontend sofware engineering
-- I’m currently learning javascript.
-- I’m looking for a new job as frontend developer.
-- How to reach me: Telegram: ilyakaverin
+interested in software engeneering
 
 <!---
 ilyakaverin/ilyakaverin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
